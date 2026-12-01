@@ -63,6 +63,4 @@ We may update this Policy when our practices or legal requirements change. We wi
 For privacy questions or requests, write to:
 
 **Intrusive Thought Gaming LLC**  
-2121 1st Ave N  
-STE R  
-Birmingham, AL 35203  
+privacy@intrusivethoughtgaming.com
